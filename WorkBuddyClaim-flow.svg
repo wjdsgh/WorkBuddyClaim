@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="140" viewBox="0 0 720 140">
+<rect width="720" height="140" rx="16" fill="#f1f5f9"/>
+<g fill="#0f766e"><rect x="20" y="35" width="195" height="70" rx="12"/><rect x="263" y="35" width="195" height="70" rx="12"/><rect x="506" y="35" width="195" height="70" rx="12"/></g>
+<g fill="white" font-family="Arial, sans-serif" font-size="19" text-anchor="middle"><text x="117" y="77">每日检查</text><text x="360" y="77">尝试领取</text><text x="603" y="77">记录并退出</text></g>
+<g stroke="#475569" stroke-width="3" fill="none"><path d="M222 70h32m-8 -7 8 7 -8 7"/><path d="M465 70h32m-8 -7 8 7 -8 7"/></g>
+</svg>
